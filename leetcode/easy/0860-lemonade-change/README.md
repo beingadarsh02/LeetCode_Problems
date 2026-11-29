@@ -50,9 +50,9 @@ Since not every customer received the correct change, the answer is false.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-11-29T08:22:19.046Z  
+**Runtime:** 2 ms (beats 99.23%)  
+**Memory:** 71.7 MB (beats 86.41%)  
+**Submitted:** 2026-11-29T08:22:26.262Z  
 
 ```java
 class Solution {
