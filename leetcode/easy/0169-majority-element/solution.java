@@ -1,18 +1,22 @@
 
+import java.util.Arrays;
+
 class Solution {
     public int majorityElement(int[] nums) {
 
         int n = nums.length;
 
-        for (int i = 0; i < n; i++) {
+        Arrays.sort(nums);
 
-            int count = 0;
+        int count = 1;
 
-            for (int j = 0; j < n; j++) {
+        for (int i = 1; i < n; i++) {
 
-                if (nums[i] == nums[j]) {
-                    count++;
-                }
+            if (nums[i] == nums[i - 1]) {
+                count++;
+            }
+            else {
+                count = 1;
             }
 
             if (count > n / 2) {
@@ -20,6 +24,6 @@ class Solution {
             }
         }
 
-        return -1;
+        return nums[0];
     }
 }
