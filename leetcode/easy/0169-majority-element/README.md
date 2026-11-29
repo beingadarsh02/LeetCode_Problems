@@ -44,26 +44,30 @@ Output: 2
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.7 MB  
-**Submitted:** 2026-11-29T08:42:02.956Z  
+**Runtime:** 10 ms (beats 32.89%)  
+**Memory:** 63 MB (beats 25.48%)  
+**Submitted:** 2026-11-29T08:46:46.224Z  
 
 ```java
+
+import java.util.Arrays;
 
 class Solution {
     public int majorityElement(int[] nums) {
 
         int n = nums.length;
 
-        for (int i = 0; i < n; i++) {
+        Arrays.sort(nums);
 
-            int count = 0;
+        int count = 1;
 
-            for (int j = 0; j < n; j++) {
+        for (int i = 1; i < n; i++) {
 
-                if (nums[i] == nums[j]) {
-                    count++;
-                }
+            if (nums[i] == nums[i - 1]) {
+                count++;
+            }
+            else {
+                count = 1;
             }
 
             if (count > n / 2) {
@@ -71,7 +75,7 @@ class Solution {
             }
         }
 
-        return -1;
+        return nums[0];
     }
 }
 
