@@ -45,31 +45,36 @@ Output: 2
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 41.1 MB  
-**Submitted:** 2026-11-29T08:41:17.772Z  
+**Memory:** 41.7 MB  
+**Submitted:** 2026-11-29T08:42:02.956Z  
 
 ```java
+
 class Solution {
     public int majorityElement(int[] nums) {
+
         int n = nums.length;
-        
-        for(int i=0; i<nums.length; i++){
-            int count =0;
-            for(int j=0; j<n; j++){
-                if(nums[i] == nums[j]){
+
+        for (int i = 0; i < n; i++) {
+
+            int count = 0;
+
+            for (int j = 0; j < n; j++) {
+
+                if (nums[i] == nums[j]) {
                     count++;
                 }
-                
             }
-            if( count > n/2){
+
+            if (count > n / 2) {
                 return nums[i];
             }
-            
         }
 
         return -1;
     }
 }
+
 ```
 
 ---
